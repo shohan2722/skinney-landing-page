@@ -1,0 +1,26 @@
+{
+  "kind": "critique-panel",
+  "score": 4,
+  "axes": {
+    "clarity": {
+      "score": 4,
+      "notes": "NYC-first offer, phone CTA, and Custom Treatment Blueprint path are clear from the hero and repeated at decision points."
+    },
+    "hierarchy": {
+      "score": 4,
+      "notes": "Sections alternate copy, proof, imagery, services, and fit assessment without repeating the same card rhythm."
+    },
+    "typography": {
+      "score": 4,
+      "notes": "Editorial serif display and restrained sans body support the luxury-medspa tone with mobile-safe type scaling."
+    },
+    "motion": {
+      "score": 4,
+      "notes": "Subtle reveal animation and sticky header state add polish without becoming flashy. Reduced-motion support is included."
+    },
+    "brand": {
+      "score": 4,
+      "notes": "Soft mauve, champagne, charcoal, warm ivory, and image-led layouts match the SKINNEY clinical-luxe direction."
+    }
+  }
+}
